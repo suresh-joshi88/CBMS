@@ -1,0 +1,60 @@
+﻿@startuml class_diagram_cbms
+package model {
+  class Money {
+    - long long paise
+    + Money(long long paise=0)
+    + Money operator+(const Money&)
+    + Money operator-(const Money&)
+    + bool operator==(const Money&)
+    + string toString()
+  }
+  class User {
+    - int userId
+    - string name
+    - string email
+    - string passwordHash
+    + getters/setters()
+  }
+  abstract class Account {
+    - int accountId
+    - int ownerId
+    - Money balance
+    + deposit(Money)
+    + withdraw(Money)
+    + getBalance(): Money
+    + virtual double calculateInterest() = 0
+  }
+  class SavingsAccount
+  class CurrentAccount
+  class Transaction {
+    - long txnId
+    - int fromAccount
+    - int toAccount
+    - Money amount
+    - string txnType
+    - string status
+    - datetime createdAt
+  }
+}
+package service {
+  interface Repository<T> {
+    + save(const T&)
+    + optional<T> findById(int)
+    + vector<T> findAll()
+  }
+  class AccountService {
+    - Repository<Account>& repo
+    - unordered_map<int, mutex*> locks
+    + deposit(int, Money)
+    + withdraw(int, Money)
+    + transfer(int, int, Money)
+  }
+  class DBConnection
+  class NotificationManager
+}
+Money --> Account : used by
+User "1" -- "0..*" Account
+Account o-- "0..*" Transaction : records
+Repository <|.. "InMemoryRepository"
+AccountService ..> Repository
+@enduml

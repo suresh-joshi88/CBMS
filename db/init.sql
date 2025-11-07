@@ -1,0 +1,33 @@
+﻿CREATE DATABASE IF NOT EXISTS cbms;
+USE cbms;
+
+CREATE TABLE users (
+  user_id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(150) NOT NULL,
+  email VARCHAR(255) UNIQUE NOT NULL,
+  password_hash VARCHAR(255) NOT NULL,
+  role ENUM('CUSTOMER','ADMIN') DEFAULT 'CUSTOMER',
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE accounts (
+  account_id INT AUTO_INCREMENT PRIMARY KEY,
+  user_id INT NOT NULL,
+  account_type ENUM('SAVINGS','CURRENT') NOT NULL,
+  balance_paise BIGINT NOT NULL DEFAULT 0,
+  currency VARCHAR(10) DEFAULT 'INR',
+  opened_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (user_id) REFERENCES users(user_id)
+);
+
+CREATE TABLE transactions (
+  txn_id BIGINT AUTO_INCREMENT PRIMARY KEY,
+  from_account INT NULL,
+  to_account INT NULL,
+  amount_paise BIGINT NOT NULL,
+  txn_type ENUM('DEPOSIT','WITHDRAW','TRANSFER') NOT NULL,
+  status ENUM('PENDING','COMPLETED','FAILED') DEFAULT 'PENDING',
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  FOREIGN KEY (from_account) REFERENCES accounts(account_id),
+  FOREIGN KEY (to_account) REFERENCES accounts(account_id)
+);

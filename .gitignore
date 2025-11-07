@@ -1,0 +1,26 @@
+﻿# Build and IDE files
+/build/
+/bin/
+/build_debug/
+/build_release/
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+
+# Visual Studio / VS Code
+.vscode/
+.vs/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules
+/frontend/node_modules/
+
+# Logs
+*.log

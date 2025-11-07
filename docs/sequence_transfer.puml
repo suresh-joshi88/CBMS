@@ -1,0 +1,33 @@
+﻿@startuml sequence_transfer_cbms
+title Transfer sequence (deadlock-free, DB transaction)
+actor Client
+participant \"API Controller\" as Controller
+participant \"TransactionService\" as TxService
+participant \"AccountService\" as AccService
+participant \"AccountRepo\" as Repo
+participant \"DBConnection\" as DB
+participant \"NotificationManager\" as Notif
+Client -> Controller : POST /api/transfer {from,to,amount}
+Controller -> TxService : transfer(from,to,amount)
+TxService -> AccService : beginTransfer(from,to,amount)
+note over AccService: determine lock order\n(min(from,to), max(from,to))
+AccService -> AccService : getLock(min)
+AccService -> AccService : getLock(max)
+AccService -> AccService : std::scoped_lock(m1,m2)
+AccService -> Repo : findById(from)
+Repo --> AccService : Account from
+AccService -> Repo : findById(to)
+Repo --> AccService : Account to
+AccService -> AccService : validate balances\nthrow if insufficient
+AccService -> DB : beginTransaction()
+DB --> AccService : TX started
+AccService -> Repo : update(from)  -- in DB TX
+AccService -> Repo : update(to)    -- in DB TX
+AccService -> Repo : insert(transaction record)
+DB -> DB : commit
+DB --> AccService : commit OK
+AccService -> Notif : notify both users
+AccService --> TxService : success
+TxService --> Controller : {status:200}
+Controller --> Client : 200 OK
+@enduml
