@@ -1,0 +1,441 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{AA48AB10-FE60-35BD-97BC-771EEDEFFAA9}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <VcpkgEnabled>false</VcpkgEnabled>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>cbms_server</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="do_not_import_user.props" Condition="exists('do_not_import_user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\bin\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">cbms_server.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">cbms_server</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\bin\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">cbms_server.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">cbms_server</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\bin\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">cbms_server.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">cbms_server</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\bin\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">cbms_server.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">cbms_server</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/lenovo/vcpkg/installed/x64-windows/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4251;4275</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;C:\Users\lenovo\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;C:\Users\lenovo\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file C:/Users/lenovo/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/bin/Debug/cbms_server.exe -installedDir C:/Users/lenovo/vcpkg/installed/x64-windows/debug/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\lenovo\vcpkg\installed\x64-windows\debug\lib\drogon.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\debug\lib\mysqlcppconnx.lib;rpcrt4.lib;crypt32.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\debug\lib\trantor.lib;advapi32.lib;ws2_32.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\debug\lib\jsoncpp.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/Debug/cbms_server.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/bin/Debug/cbms_server.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/lenovo/vcpkg/installed/x64-windows/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DisableSpecificWarnings>4251;4275</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;C:\Users\lenovo\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;C:\Users\lenovo\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file C:/Users/lenovo/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/bin/Release/cbms_server.exe -installedDir C:/Users/lenovo/vcpkg/installed/x64-windows/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\lenovo\vcpkg\installed\x64-windows\lib\drogon.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\lib\mysqlcppconnx.lib;rpcrt4.lib;crypt32.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\lib\trantor.lib;advapi32.lib;ws2_32.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\debug\lib\jsoncpp.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/Release/cbms_server.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/bin/Release/cbms_server.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/lenovo/vcpkg/installed/x64-windows/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DisableSpecificWarnings>4251;4275</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;C:\Users\lenovo\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;C:\Users\lenovo\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file C:/Users/lenovo/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/bin/MinSizeRel/cbms_server.exe -installedDir C:/Users/lenovo/vcpkg/installed/x64-windows/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\lenovo\vcpkg\installed\x64-windows\lib\drogon.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\lib\mysqlcppconnx.lib;rpcrt4.lib;crypt32.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\lib\trantor.lib;advapi32.lib;ws2_32.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\debug\lib\jsoncpp.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/MinSizeRel/cbms_server.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/bin/MinSizeRel/cbms_server.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/lenovo/vcpkg/installed/x64-windows/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4251;4275</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;C:\Users\lenovo\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend;C:\Users\lenovo\vcpkg\installed\x64-windows\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file C:/Users/lenovo/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/bin/RelWithDebInfo/cbms_server.exe -installedDir C:/Users/lenovo/vcpkg/installed/x64-windows/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Users\lenovo\vcpkg\installed\x64-windows\lib\drogon.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\lib\mysqlcppconnx.lib;rpcrt4.lib;crypt32.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\lib\trantor.lib;advapi32.lib;ws2_32.lib;C:\Users\lenovo\vcpkg\installed\x64-windows\debug\lib\jsoncpp.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/RelWithDebInfo/cbms_server.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/bin/RelWithDebInfo/cbms_server.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lenovo/Desktop/OOPSproject/CBMS/backend -BC:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server --check-stamp-file C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeDependentOption.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindOpenSSL.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindZLIB.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\SelectLibraryConfigurations.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeCXXCompiler.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeRCCompiler.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeSystem.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-config-version.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonUtilities.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindBrotli.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindFilesystem.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindJsoncpp.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\ParseAndAddDrogonTests.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\mysql-concpp\mysql-concpp-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\openssl\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-config-version.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-generate.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-module.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-options.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\zlib\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\scripts\buildsystems\vcpkg.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lenovo/Desktop/OOPSproject/CBMS/backend -BC:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server --check-stamp-file C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeDependentOption.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindOpenSSL.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindZLIB.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\SelectLibraryConfigurations.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeCXXCompiler.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeRCCompiler.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeSystem.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-config-version.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonUtilities.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindBrotli.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindFilesystem.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindJsoncpp.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\ParseAndAddDrogonTests.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\mysql-concpp\mysql-concpp-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\openssl\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-config-version.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-generate.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-module.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-options.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\zlib\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\scripts\buildsystems\vcpkg.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lenovo/Desktop/OOPSproject/CBMS/backend -BC:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server --check-stamp-file C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeDependentOption.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindOpenSSL.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindZLIB.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\SelectLibraryConfigurations.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeCXXCompiler.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeRCCompiler.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeSystem.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-config-version.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonUtilities.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindBrotli.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindFilesystem.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindJsoncpp.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\ParseAndAddDrogonTests.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\mysql-concpp\mysql-concpp-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\openssl\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-config-version.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-generate.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-module.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-options.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\zlib\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\scripts\buildsystems\vcpkg.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lenovo/Desktop/OOPSproject/CBMS/backend -BC:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server --check-stamp-file C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeDependentOption.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeFindDependencyMacro.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakePushCheckState.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckCXXSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Compiler\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindOpenSSL.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\FindZLIB.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Internal\CheckSourceRuns.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Linker\MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-4.1\Modules\SelectLibraryConfigurations.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeCXXCompiler.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeRCCompiler.cmake;C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\4.1.2\CMakeSystem.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\absl\abslTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-config-version.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\c-ares\c-ares-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\DrogonUtilities.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindBrotli.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindFilesystem.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\FindJsoncpp.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\drogon\ParseAndAddDrogonTests.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\mysql-concpp\mysql-concpp-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\openssl\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-config-version.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-generate.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-module.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-options.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\protobuf-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorConfig.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorConfigVersion.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\trantor\TrantorTargets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\unofficial-mysql-connector-cpp\unofficial-mysql-connector-cpp-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-config.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;C:\Users\lenovo\vcpkg\installed\x64-windows\share\zlib\vcpkg-cmake-wrapper.cmake;C:\Users\lenovo\vcpkg\scripts\buildsystems\vcpkg.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\server.cpp" />
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\exceptions\BankingExceptions.h" />
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\Account.h" />
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\CurrentAccount.h" />
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\Money.h" />
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\SavingsAccount.h" />
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\Transaction.h" />
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\User.h" />
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\repo\MySQLRepository.h" />
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\repo\Repository.h" />
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\service\AccountService.h" />
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\service\TransactionService.h" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\build_server\ZERO_CHECK.vcxproj">
+      <Project>{434E153A-3567-38ED-AD3F-6CEBDF1511A4}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\exceptions\BankingExceptions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\Account.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\CurrentAccount.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\Money.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\SavingsAccount.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\Transaction.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\models\User.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\repo\InMemoryRepository.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\repo\MySQLRepository.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\repo\Repository.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\service\AccountService.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\src\service\TransactionService.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\lenovo\Desktop\OOPSproject\CBMS\backend\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{E768D58E-EAFA-3CAD-85DA-F5B28E35B67F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0EF958B7-02A3-3B51-AB1A-BD8427570656}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,3 @@
+C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/CMakeFiles/cbms_server.dir
+C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/CMakeFiles/ALL_BUILD.dir
+C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/CMakeFiles/ZERO_CHECK.dir

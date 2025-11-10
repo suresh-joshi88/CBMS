@@ -1,0 +1,10 @@
+^C:\USERS\LENOVO\DESKTOP\OOPSPROJECT\CBMS\BACKEND\BUILD_SERVER\CMAKEFILES\B9E946CC8A41F592315561D991B521F5\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lenovo/Desktop/OOPSproject/CBMS/backend -BC:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/CBMS_Backend.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

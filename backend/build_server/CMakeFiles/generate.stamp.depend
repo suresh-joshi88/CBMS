@@ -1,0 +1,88 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCXXInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCommonLanguageInclude.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDependentOption.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindDependencyMacro.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeGenericSystem.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeInitializeConfigs.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeLanguageInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakePushCheckState.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeRCInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeSystemSpecificInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeSystemSpecificInitialize.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CheckCXXSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CheckCXXSourceRuns.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CheckIncludeFileCXX.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CheckLibraryExists.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindOpenSSL.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindZLIB.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeCXXLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeCommonLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CheckSourceRuns.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Linker/MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Linker/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Linker/Windows-MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Linker/Windows-MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-Initialize.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC-CXX.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/WindowsPaths.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/SelectLibraryConfigurations.cmake
+C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/CMakeLists.txt
+C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/CMakeFiles/4.1.2/CMakeCXXCompiler.cmake
+C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/CMakeFiles/4.1.2/CMakeRCCompiler.cmake
+C:/Users/lenovo/Desktop/OOPSproject/CBMS/backend/build_server/CMakeFiles/4.1.2/CMakeSystem.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/absl/abslConfig.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/absl/abslConfigVersion.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/absl/abslTargets-debug.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/absl/abslTargets-release.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/absl/abslTargets.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/c-ares/c-ares-config-version.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/c-ares/c-ares-config.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/c-ares/c-ares-targets-debug.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/c-ares/c-ares-targets-release.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/c-ares/c-ares-targets.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/drogon/DrogonConfig.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/drogon/DrogonConfigVersion.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/drogon/DrogonTargets-debug.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/drogon/DrogonTargets-release.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/drogon/DrogonTargets.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/drogon/DrogonUtilities.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/drogon/FindBrotli.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/drogon/FindFilesystem.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/drogon/FindJsoncpp.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/drogon/ParseAndAddDrogonTests.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/mysql-concpp/mysql-concpp-config.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/openssl/vcpkg-cmake-wrapper.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/protobuf/protobuf-config-version.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/protobuf/protobuf-config.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/protobuf/protobuf-generate.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/protobuf/protobuf-module.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/protobuf/protobuf-options.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/protobuf/protobuf-targets-debug.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/protobuf/protobuf-targets-release.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/protobuf/protobuf-targets.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/protobuf/vcpkg-cmake-wrapper.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/trantor/TrantorConfig.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/trantor/TrantorConfigVersion.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/trantor/TrantorTargets-debug.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/trantor/TrantorTargets-release.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/trantor/TrantorTargets.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/unofficial-mysql-connector-cpp/unofficial-mysql-connector-cpp-config.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/unofficial-mysql-connector-cpp/unofficial-mysql-connector-cpp-targets-debug.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/unofficial-mysql-connector-cpp/unofficial-mysql-connector-cpp-targets-release.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/unofficial-mysql-connector-cpp/unofficial-mysql-connector-cpp-targets.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/utf8_range/utf8_range-config.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/utf8_range/utf8_range-targets-debug.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/utf8_range/utf8_range-targets-release.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/utf8_range/utf8_range-targets.cmake
+C:/Users/lenovo/vcpkg/installed/x64-windows/share/zlib/vcpkg-cmake-wrapper.cmake
+C:/Users/lenovo/vcpkg/scripts/buildsystems/vcpkg.cmake
