@@ -168,6 +168,100 @@ bool transferAtomic(int fromId, int toId, long long amountPaise, std::string& er
         return false;
     }
 }
+// deposit: add amountPaise to account id
+bool deposit(int accountId, long long amountPaise, std::string &err) const {
+    if (amountPaise <= 0) { err = "amount must be > 0"; return false; }
+    try {
+        auto sess = makeSession_();
+        sess.sql("USE " + schema_).execute();
+        sess.sql("START TRANSACTION").execute();
+
+        mysqlx::SqlResult res = sess.sql(
+            "UPDATE accounts SET balance_paise = balance_paise + ? WHERE id = ?"
+        ).bind(amountPaise).bind(accountId).execute();
+
+        if (res.getAffectedItemsCount() != 1) {
+            sess.sql("ROLLBACK").execute();
+            err = "account not found";
+            return false;
+        }
+
+        sess.sql("INSERT INTO transactions (from_account, to_account, amount_paise, txn_type, status) "
+                 "VALUES (NULL, ?, ?, 'DEPOSIT', 'COMPLETED')").bind(accountId).bind(amountPaise).execute();
+
+        sess.sql("COMMIT").execute();
+        return true;
+    } catch (const mysqlx::Error &e) {
+        try { auto s = makeSession_(); s.sql("USE " + schema_).execute(); s.sql("ROLLBACK").execute(); } catch(...) {}
+        err = std::string("mysqlx error: ") + e.what();
+        return false;
+    } catch (const std::exception &e) {
+        err = e.what();
+        return false;
+    }
+}
+
+// withdraw: subtract only if enough balance
+bool withdraw(int accountId, long long amountPaise, std::string &err) const {
+    if (amountPaise <= 0) { err = "amount must be > 0"; return false; }
+    try {
+        auto sess = makeSession_();
+        sess.sql("USE " + schema_).execute();
+        sess.sql("START TRANSACTION").execute();
+
+        // conditional debit
+        mysqlx::SqlResult debitRes = sess.sql(
+            "UPDATE accounts SET balance_paise = balance_paise - ? WHERE id = ? AND balance_paise >= ?"
+        ).bind(amountPaise).bind(accountId).bind(amountPaise).execute();
+
+        if (debitRes.getAffectedItemsCount() != 1) {
+            sess.sql("ROLLBACK").execute();
+            err = "insufficient funds or account not found";
+            return false;
+        }
+
+        sess.sql("INSERT INTO transactions (from_account, to_account, amount_paise, txn_type, status) "
+                 "VALUES (?, NULL, ?, 'WITHDRAW', 'COMPLETED')").bind(accountId).bind(amountPaise).execute();
+
+        sess.sql("COMMIT").execute();
+        return true;
+    } catch (const mysqlx::Error &e) {
+        try { auto s = makeSession_(); s.sql("USE " + schema_).execute(); s.sql("ROLLBACK").execute(); } catch(...) {}
+        err = std::string("mysqlx error: ") + e.what();
+        return false;
+    } catch (const std::exception &e) {
+        err = e.what();
+        return false;
+    }
+}
+
+// fetch transactions for one account (from or to)
+std::vector<TransactionDTO> findTransactionsForAccount(int accountId, int limit = 100) const {
+    if (limit <= 0) limit = 100;
+    auto sess = makeSession_();
+    sess.sql("USE " + schema_).execute();
+
+    auto result = sess.sql(
+        "SELECT id, from_account, to_account, amount_paise, txn_type, status, created_at "
+        "FROM transactions WHERE from_account = ? OR to_account = ? "
+        "ORDER BY created_at DESC LIMIT ?"
+    ).bind(accountId).bind(accountId).bind(limit).execute();
+
+    std::vector<TransactionDTO> out;
+    for (auto row : result) {
+        TransactionDTO t;
+        t.id = row[0].isNull() ? 0LL : row[0].get<long long>();
+        if (!row[1].isNull()) t.from_account = row[1].get<int>();
+        if (!row[2].isNull()) t.to_account = row[2].get<int>();
+        t.amount_paise = row[3].isNull() ? 0LL : row[3].get<long long>();
+        t.txn_type = row[4].isNull() ? std::string() : row[4].get<std::string>();
+        t.status = row[5].isNull() ? std::string() : row[5].get<std::string>();
+        if (!row[6].isNull()) t.created_at = row[6].get<std::string>();
+        out.push_back(std::move(t));
+    }
+    return out;
+}
+
 
 
 private:

@@ -1,62 +1,51 @@
-﻿import React, { useEffect, useState } from "react";
-import { postJSON, getJSON } from "../api/client";
-
-type Account = { id: number; type: string; balance_paise: number; balance_rupees?: number };
+﻿import { useState } from "react";
 
 export default function Transfer() {
-  const [accounts, setAccounts] = useState<Account[]>([]);
-  const [from, setFrom] = useState<number | "">("");
-  const [to, setTo] = useState<number | "">("");
-  const [amount, setAmount] = useState<number | "">("");
-  const [msg, setMsg] = useState<string | null>(null);
+  const [from, setFrom] = useState<number>(1);
+  const [to, setTo] = useState<number>(2);
+  const [amount, setAmount] = useState<number>(0);
+  const [msg, setMsg] = useState("");
 
-  useEffect(() => {
-    getJSON<Account[]>("/accounts")
-      .then(list => {
-        const mapped = list.map(a => ({ ...a, balance_rupees: (a.balance_paise || 0) / 100.0 }));
-        setAccounts(mapped);
-      })
-      .catch(e => setMsg(String(e)));
-  }, []);
-
-  async function submit(e: React.FormEvent) {
-    e.preventDefault();
-    setMsg(null);
-    if (!from || !to || !amount) { setMsg("Please fill all fields"); return; }
-    try {
-      const res = await postJSON<any>("/transfer", { from: Number(from), to: Number(to), amount_paise: Math.round(Number(amount) * 100) });
-      if (res?.success) {
-        setMsg("Transfer success: " + (res.txnId ?? ""));
-        const upd = await getJSON<Account[]>("/accounts");
-        setAccounts(upd.map(a => ({ ...a, balance_rupees: (a.balance_paise || 0) / 100.0 })));
-      } else {
-        setMsg("Error: " + (res?.error ?? "unknown"));
-      }
-    } catch (err: any) {
-      setMsg(err.message || String(err));
-    }
+  async function submit() {
+    const res = await fetch("/api/transfer", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        from,
+        to,
+        amount_paise: amount * 100,
+      }),
+    });
+    setMsg(JSON.stringify(await res.json()));
   }
 
   return (
-    <div className="max-w-md">
-      <h2 className="text-xl font-semibold mb-4">Transfer Money</h2>
-      <form onSubmit={submit} className="space-y-3">
-        <select className="w-full p-2 border rounded" value={from} onChange={e => setFrom(e.target.value === "" ? "" : Number(e.target.value))}>
-          <option value="">From account</option>
-          {accounts.map(a => <option key={a.id} value={a.id}>{a.id} • {a.type} • ₹{(a.balance_rupees ?? 0).toFixed(2)}</option>)}
-        </select>
+    <div>
+      <h2>Transfer Money</h2>
 
-        <select className="w-full p-2 border rounded" value={to} onChange={e => setTo(e.target.value === "" ? "" : Number(e.target.value))}>
-          <option value="">To account</option>
-          {accounts.map(a => <option key={a.id} value={a.id}>{a.id} • {a.type} • ₹{(a.balance_rupees ?? 0).toFixed(2)}</option>)}
-        </select>
+      <input
+        type="number"
+        value={from}
+        onChange={(e) => setFrom(Number(e.target.value))}
+        placeholder="From Account ID"
+      />
 
-        <input className="w-full p-2 border rounded" placeholder="Amount in ₹" value={amount} onChange={e => setAmount(e.target.value === "" ? "" : Number(e.target.value))} />
+      <input
+        type="number"
+        value={to}
+        onChange={(e) => setTo(Number(e.target.value))}
+        placeholder="To Account ID"
+      />
 
-        <button type="submit" className="w-full p-2 bg-blue-600 text-white rounded">Transfer</button>
-      </form>
+      <input
+        type="number"
+        value={amount}
+        onChange={(e) => setAmount(Number(e.target.value))}
+        placeholder="₹ Amount"
+      />
 
-      {msg && <div className="mt-3 text-sm text-red-600">{msg}</div>}
+      <button onClick={submit}>Transfer</button>
+      <pre>{msg}</pre>
     </div>
   );
 }

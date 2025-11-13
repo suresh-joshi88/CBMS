@@ -46,7 +46,7 @@ Global
 		{AA48AB10-FE60-35BD-97BC-771EEDEFFAA9}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {0D644158-9954-3EBD-BCBA-B8BB03B31104}
+		SolutionGuid = {9058E9D8-5924-3CEC-A2F7-4C3816F35882}
 	EndGlobalSection
 	GlobalSection(ExtensibilityAddIns) = postSolution
 	EndGlobalSection

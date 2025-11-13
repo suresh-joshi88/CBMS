@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { getJSON } from "../api/client";
 
 type Account = { id: number; type: string; balance_paise: number; balance_rupees?: number };
